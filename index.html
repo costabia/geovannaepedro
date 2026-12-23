@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f4f0e7" />
+  <meta name="description" content="Geovanna & Pedro — nosso casamento." />
+  <title>Geovanna &amp; Pedro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Montserrat:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/2x/monograma@2x.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="site-locked">
+  <div class="intro-screen" id="intro-screen" role="dialog" aria-label="Abertura do convite">
+    <div class="intro-content">
+      <img class="intro-monogram" src="assets/SVG/monograma.svg" alt="Monograma de Geovanna e Pedro" />
+      <button class="enter-button" id="enter-button" type="button">Clique aqui para entrar</button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" aria-label="Geovanna e Pedro — início"><img src="assets/SVG/monograma.svg" alt="" /></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-links">
+        <a href="#inicio">Início</a>
+        <a href="#nosso-dia">Nosso dia</a>
+        <a href="#programacao">Programação</a>
+        <a href="#dress-code">Dress code</a>
+        <a href="#hospedagem">Hospedagem</a>
+        <a href="#confirmacao">Confirmação</a>
+        <a href="#presentes">Presentes</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio" aria-label="Geovanna e Pedro">
+      <video class="hero-video" id="hero-video" muted loop playsinline preload="metadata" aria-hidden="true"><source src="assets/2x/video.mp4" type="video/mp4" /></video>
+      <div class="hero-overlay"></div>
+      <div class="hero-content"><img class="hero-title" src="assets/SVG/titulos-hero.svg" alt="Geovanna e Pedro" /></div>
+    </section>
+
+    <section class="intro-section" id="nosso-dia">
+      <img class="intro-frame" src="assets/SVG/moldura-branca.svg" alt="" aria-hidden="true" />
+      <img class="section-monogram" src="assets/2x/monograma-selo.png" alt="Monograma de Geovanna e Pedro" loading="lazy" />
+      <h2>BEM-VINDOS</h2>
+      <div class="welcome-copy">
+        <p>Há caminhos que Deus escreve com cuidado, amor e propósito. O nosso começou na fé, cresceu em companheirismo e agora nos conduz ao dia em que diremos “sim” diante de Deus, da nossa família e das pessoas que amamos.</p>
+        <p>Seja bem-vindo ao nosso site. Aqui você encontra as informações mais importantes para celebrar esse dia conosco.</p>
+        <img class="welcome-bird" src="assets/SVG/birds.svg" alt="" aria-hidden="true" loading="lazy" />
+      </div>
+    </section>
+
+    <section class="verse-section" aria-labelledby="verse-title">
+      <img class="verse-image" src="assets/2x/image.png" alt="Alianças sobre uma Bíblia aberta" loading="lazy" />
+      <div class="verse-copy" >
+        <p class="verse-reference" style="margin-bottom: 20px;">eu, você & Deus</p>
+        <blockquote>“O cordão de três dobras não se rompe com facilidade.”</blockquote>
+        <p class="verse-reference">Eclesiastes 4:12</p>
+      </div>
+    </section>
+
+    <section class="schedule-section" id="programacao" aria-labelledby="schedule-title">
+      <p class="schedule-eyebrow">Um dia para celebrar</p>
+      <h2 id="schedule-title">Programação</h2>
+      <p style="margin: 0 !important; font-size: 16px !important; font-weight: 500;">
+        21 . 04 . 2027
+      </p>
+
+
+      <div class="schedule-track">
+      <svg class="schedule-curve schedule-curve-desktop" viewBox="0 0 1000 220" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M165 60 C275 190 390 190 500 60 C610 -70 725 -70 835 60" />
+      </svg>
+      <svg class="schedule-curve schedule-curve-mobile" viewBox="0 0 400 500" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M335 48 C335 145 65 145 65 245 C65 345 335 345 335 445" />
+      </svg>
+      <ol class="schedule-list">
+        <li class="schedule-item">
+          <img src="assets/SVG/cerimonia.svg" alt="" aria-hidden="true" />
+          <time datetime="15:30">15:30</time>
+          <h3>Cerimônia</h3>
+          <p style="font-size: 12px !important;">Lago</p>
+        </li>
+        <li class="schedule-item">
+          <img src="assets/SVG/coquetel.svg" alt="" aria-hidden="true" />
+          <time datetime="17:00">17:00</time>
+          <h3>Coquetel</h3>
+          <p style="font-size: 12px !important;">Lago</p>
+        </li>
+        <li class="schedule-item">
+          <img src="assets/SVG/festa.svg" alt="" aria-hidden="true" />
+          <time datetime="19:00">19:00</time>
+          <h3>Recepção</h3>
+          <p style="font-size: 12px !important;">Salão Principal</p>
+        </li>
+      </ol>
+            <p style="margin: 50px 0 0 0 !important; font-weight: 500;">
+        FAZENDA PEDACINHO DO CÉU
+      </p>
+      <p style="margin: 0 !important;">Tatuí - SP</p>
+      </div>
+
+      <aside class="schedule-notes" aria-labelledby="schedule-notes-title">
+        <p>- Como estaremos ao ar livre até a noite, recomendamos trazer um agasalho.</p>
+        <p>- Para maior conforto, sugerimos evitar salto fino, pois o local possui áreas de grama.</p>
+      </aside>
+    </section>
+
+    <section class="countdown-section" aria-label="Contagem regressiva até o casamento">
+      <p class="countdown-eyebrow">Até o nosso sim</p>
+      <div class="schedule-countdown" id="schedule-countdown" role="timer" aria-label="Contagem regressiva para o casamento">
+        <span><strong data-countdown-days>—</strong><small>dias</small></span>
+        <i aria-hidden="true">:</i>
+        <span><strong data-countdown-hours>—</strong><small>horas</small></span>
+        <i aria-hidden="true">:</i>
+        <span><strong data-countdown-minutes>—</strong><small>minutos</small></span>
+        <i aria-hidden="true">:</i>
+        <span><strong data-countdown-seconds>—</strong><small>segundos</small></span>
+      </div>
+    </section>
+
+    <section class="dresscode-section" id="dress-code" aria-labelledby="dresscode-title">
+      <div class="dresscode-panel">
+        <h2 id="dresscode-title">Dress code</h2>
+        <p class="dresscode-intro">Uma celebração ao ar livre, leve e elegante.</p>
+        <div class="dresscode-columns">
+          <article class="dresscode-column dresscode-allowed">
+            <h3>O que vestir</h3>
+            <p>Traje esporte fino.</p>
+            <p>Mulheres: vestidos, conjuntos ou macacões. Homens: camisa social e calça social.</p>
+            <p>Cores sugeridas: tons suaves, cinza e azul claro.</p>
+            <p>Os padrinhos usarão conjunto em tom bege, e as madrinhas e amigas de honra estarão de amarelo e rosa danone.</p>
+            <img class="dresscode-illustration" src="assets/2x/aquarela-pode.png" alt="Ilustração em aquarela de convidados com trajes sociais leves" loading="lazy" />
+
+          </article>
+          <article class="dresscode-column dresscode-avoid">
+            <h3>O que evitar</h3>
+            <p>Pedimos aos convidados que evitem bege, amarelo, rosa danone, branco, off-white e tons muito próximos ao vestido da noiva, para preservar a harmonia da cerimônia.</p>
+            <p>O bege será usado pelos padrinhos, e o amarelo e rosa danone pelas madrinhas e amigas de honra. Evitem também verde-musgo e verde pastel, reservados às mães dos noivos.</p>
+             <img class="dresscode-illustration" src="assets/2x/aquarela-naopode.png" alt="Ilustração em aquarela de convidados com trajes sociais leves" loading="lazy" />
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="lodging-section" id="hospedagem" aria-label="Dicas de hospedagem">
+       <h2 id="schedule-title">DICAS</h2>
+      <p>Para quem vem de fora, reunimos algumas sugestões em Tatuí e região.</p>
+      <button class="lodging-open" id="lodging-open" type="button" aria-haspopup="dialog" aria-controls="lodging-dialog">Dicas de hospedagem</button>
+      <button class="lodging-open lodging-beauty-open" id="beauty-open" type="button" aria-haspopup="dialog" aria-controls="beauty-dialog">Cabelo e maquiagem</button>
+     <img class="lodging-illustration" src="assets/SVG/hospedagem.svg" alt="" aria-hidden="true" />
+      <dialog class="lodging-dialog" id="lodging-dialog" aria-labelledby="lodging-title">
+        <button class="lodging-close" type="button" aria-label="Fechar dicas de hospedagem">×</button>
+        <p class="lodging-eyebrow">Hospedagem e estadia</p>
+        <h2 id="lodging-title">Sugestões em Tatuí</h2>
+        <p class="lodging-intro">Recomendamos fazer sua reserva com antecedência diretamente com o hotel escolhido.</p>
+        <div class="lodging-hotels">
+          <article class="lodging-hotel">
+            <h3>Hotel Cittari Tatuí</h3>
+            <p class="lodging-address">Rua Doutor Prudente de Moraes, 1088, Tatuí</p>
+            <p>No coração de Tatuí, é uma opção prática e confortável, com fácil acesso aos principais pontos da cidade.</p>
+            <div class="lodging-links"><a href="https://www.booking.com/searchresults.pt-br.html?ss=Hotel+Cittari+Tatu%C3%AD" target="_blank" rel="noopener noreferrer">Ver no Booking</a><a href="https://www.google.com/search?q=Hotel+Cittari+Tatu%C3%AD" target="_blank" rel="noopener noreferrer">Pesquisar no Google</a></div>
+          </article>
+          <article class="lodging-hotel">
+            <h3>Ibis Tatuí</h3>
+            <p class="lodging-address">Rua Jaqueline Poles, 215 – Jardim Wanderley, Tatuí/SP – 18277-018</p>
+            <p>Ideal para quem busca conforto, praticidade e a qualidade já conhecida da rede ibis.</p>
+            <div class="lodging-links"><a href="https://www.booking.com/searchresults.pt-br.html?ss=Ibis+Tatu%C3%AD" target="_blank" rel="noopener noreferrer">Ver no Booking</a><a href="https://www.google.com/search?q=Ibis+Tatu%C3%AD" target="_blank" rel="noopener noreferrer">Pesquisar no Google</a></div>
+          </article>
+          <article class="lodging-hotel">
+            <h3>Cortese Hotel</h3>
+            <p class="lodging-address">Rua Cônego Demétrio, 185, Tatuí</p>
+            <p>Uma excelente opção para quem prefere se hospedar em Tatuí, com ambiente moderno e confortável.</p>
+            <div class="lodging-links"><a href="https://www.booking.com/searchresults.pt-br.html?ss=Cortese+Hotel+Tatu%C3%AD" target="_blank" rel="noopener noreferrer">Ver no Booking</a><a href="https://www.google.com/search?q=Cortese+Hotel+Tatu%C3%AD" target="_blank" rel="noopener noreferrer">Pesquisar no Google</a></div>
+          </article>
+        </div>
+      </dialog>
+      <dialog class="lodging-dialog beauty-dialog" id="beauty-dialog" aria-labelledby="beauty-title">
+        <button class="lodging-close beauty-close" type="button" aria-label="Fechar dica de cabelo e maquiagem">×</button>
+        <p class="lodging-eyebrow">Dica de beleza</p>
+        <h2 id="beauty-title">Cabelo e maquiagem</h2>
+        <div class="lodging-hotels">
+          <article class="lodging-hotel">
+            <h3>Studio Kethelen Araujo</h3>
+            <p>Confira o trabalho e entre em contato pelo Instagram para informações sobre cabelo e maquiagem.</p>
+            <div class="lodging-links"><a href="https://www.instagram.com/studiokethelenaraujo?bqrl=ZGgxcjduNTlzeHVl" target="_blank" rel="noopener noreferrer">Ver no Instagram</a></div>
+          </article>
+        </div>
+      </dialog>
+    </section>
+
+    <section class="monogram-feature" aria-label="Geovanna e Pedro">
+      <img src="assets/SVG/monograma.svg" alt="Monograma de Geovanna e Pedro" loading="lazy" />
+    </section>
+
+    <section class="confirm-section" id="confirmacao">
+      <img class="confirm-envelope" src="assets/svg/envelope.svg" alt="Envelope com o convite para confirmar sua presença" loading="lazy" />
+    </section>
+
+    <section class="gifts-section" id="presentes" aria-labelledby="gifts-title">
+      <p class="gifts-eyebrow">Com carinho</p>
+      <h2 id="gifts-title">Lista de presentes</h2>
+      <p class="gifts-intro">Sua presença já é um presente muito especial. Se desejar, escolha uma contribuição para o início da nossa vida a dois.</p>
+      <div class="gift-grid" id="gift-grid"></div>
+      <dialog class="gift-dialog" id="gift-dialog" aria-labelledby="gift-dialog-title">
+        <button class="gift-dialog-close" id="gift-dialog-close" type="button" aria-label="Fechar Pix">×</button>
+        <p class="gifts-eyebrow">Uma contribuição com carinho</p>
+        <h2 id="gift-dialog-title">Presente escolhido</h2>
+        <p class="gift-dialog-name" id="gift-dialog-name"></p>
+        <p class="gift-dialog-amount" id="gift-dialog-amount"></p>
+        <p class="gift-recipient" id="gift-recipient"></p>
+        <label class="gift-payload-label" for="gift-payload">Pix copia e cola</label>
+        <textarea id="gift-payload" class="gift-payload" readonly rows="4"></textarea>
+        <button class="gift-modal-copy" id="gift-modal-copy" type="button">Copiar Pix</button>
+        <p class="gift-modal-feedback" id="gift-modal-feedback" aria-live="polite"></p>
+      </dialog>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <span>Geovanna &amp; Pedro · 21 de abril de 2027</span>
+    <a href="https://www.instagram.com/studiocoraoficial/" target="_blank" rel="noopener noreferrer">@studiocoraoficial</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

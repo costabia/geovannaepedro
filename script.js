@@ -171,13 +171,19 @@ window.setInterval(updateCountdown, 1000);
 function revealIntroCover() {
   if (!document.body.classList.contains('video-loading')) return;
   document.body.classList.remove('video-loading');
-  videoLoader.classList.add('is-done');
-  window.setTimeout(() => videoLoader.remove(), 500);
+  window.clearTimeout(videoReadyFallback);
+  introScreen.addEventListener('transitionend', (event) => {
+    if (event.target !== introScreen || event.propertyName !== 'opacity') return;
+    videoLoader.classList.add('is-done');
+    window.setTimeout(() => videoLoader.remove(), 350);
+  }, { once: true });
 }
 
+const videoReadyFallback = window.setTimeout(revealIntroCover, 8000);
 if (heroVideo.readyState >= HTMLMediaElement.HAVE_FUTURE_DATA) {
   revealIntroCover();
 } else {
+  heroVideo.addEventListener('loadeddata', revealIntroCover, { once: true });
   heroVideo.addEventListener('canplay', revealIntroCover, { once: true });
   heroVideo.addEventListener('error', revealIntroCover, { once: true });
   heroVideo.load();

@@ -41,7 +41,7 @@ body.site-locked {
     position: absolute;
     z-index: -1;
     inset: 0;
-    background: url("assets/2x/background@2x.png") center / cover no-repeat;
+    background: url("assets/2x/background-cover-desktop.jpg") center / cover no-repeat;
     content: "";
     opacity: .5;
     pointer-events: none;
@@ -888,7 +888,7 @@ h2 {
     position: absolute;
     z-index: 0;
     inset: 0;
-    background: rgba(20, 23, 18, .88);
+    background: rgba(20, 23, 18, .68);
 }
 
 .monogram-feature img {
@@ -1151,11 +1151,11 @@ footer {
 
 @media(max-width:700px) {
     .intro-screen::before {
-        background-image: url("assets/2x/background-mobile@2x.png");
+        background-image: url("assets/2x/background-cover-mobile.jpg");
     }
 
     .intro-section::before {
-        background-image: url("assets/2x/background-mobile@2x.png");
+        background-image: url("assets/2x/background-mobile_1@2x.png");
     }
 
     .site-header {

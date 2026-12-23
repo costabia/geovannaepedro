@@ -5,11 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#f4f0e7" />
   <meta name="description" content="Geovanna & Pedro — nosso casamento." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Geovanna &amp; Pedro" />
+  <meta property="og:description" content="Estamos muito felizes em celebrar esse dia com você." />
+  <meta property="og:image" content="/assets/3x/image@3x-100.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="/assets/3x/image@3x-100.jpg" />
   <title>Geovanna &amp; Pedro</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Montserrat:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="preload" as="image" href="assets/2x/monograma@2x.png" />
+  <link rel="preload" as="image" href="assets/2x/background-cover-desktop.jpg" fetchpriority="high" media="(min-width: 701px)" />
+  <link rel="preload" as="image" href="assets/2x/background-cover-mobile.jpg" fetchpriority="high" media="(max-width: 700px)" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body class="site-locked">
@@ -38,7 +45,7 @@
 
   <main>
     <section class="hero" id="inicio" aria-label="Geovanna e Pedro">
-      <video class="hero-video" id="hero-video" muted loop playsinline preload="metadata" aria-hidden="true"><source src="assets/2x/video.mp4" type="video/mp4" /></video>
+      <video class="hero-video" id="hero-video" muted loop playsinline preload="auto" poster="assets/3x/image@3x-100.jpg" aria-hidden="true"><source src="assets/2x/video.mp4" type="video/mp4" /></video>
       <div class="hero-overlay"></div>
       <div class="hero-content"><img class="hero-title" src="assets/SVG/titulos-hero.svg" alt="Geovanna e Pedro" /></div>
     </section>
@@ -198,7 +205,7 @@
     </section>
 
     <section class="confirm-section" id="confirmacao">
-      <img class="confirm-envelope" src="assets/svg/envelope.svg" alt="Envelope com o convite para confirmar sua presença" loading="lazy" />
+      <img class="confirm-envelope" src="assets/SVG/envelope.svg" alt="Envelope com o convite para confirmar sua presença" loading="lazy" />
     </section>
 
     <section class="gifts-section" id="presentes" aria-labelledby="gifts-title">

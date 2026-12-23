@@ -19,7 +19,12 @@
   <link rel="preload" as="image" href="assets/2x/background-cover-mobile.jpg" fetchpriority="high" media="(max-width: 700px)" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body class="site-locked">
+<body class="site-locked video-loading">
+  <div class="video-loader" id="video-loader" role="status" aria-live="polite">
+    <div class="video-loader-mark">
+      <img src="assets/SVG/monograma.svg" alt="" />
+    </div>
+  </div>
   <div class="intro-screen" id="intro-screen" role="dialog" aria-label="Abertura do convite">
     <div class="intro-content">
       <img class="intro-monogram" src="assets/SVG/monograma.svg" alt="Monograma de Geovanna e Pedro" />

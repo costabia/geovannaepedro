@@ -3,6 +3,7 @@ const toggle = document.querySelector('.menu-toggle');
 const introScreen = document.querySelector('#intro-screen');
 const enterButton = document.querySelector('#enter-button');
 const heroVideo = document.querySelector('#hero-video');
+const videoLoader = document.querySelector('#video-loader');
 const lodgingOpen = document.querySelector('#lodging-open');
 const lodgingDialog = document.querySelector('#lodging-dialog');
 const lodgingClose = document.querySelector('.lodging-close');
@@ -167,9 +168,31 @@ function updateCountdown() {
 updateCountdown();
 window.setInterval(updateCountdown, 1000);
 
-enterButton.addEventListener('click', () => {
+function revealIntroCover() {
+  if (!document.body.classList.contains('video-loading')) return;
+  document.body.classList.remove('video-loading');
+  videoLoader.classList.add('is-done');
+  window.setTimeout(() => videoLoader.remove(), 500);
+}
+
+if (heroVideo.readyState >= HTMLMediaElement.HAVE_FUTURE_DATA) {
+  revealIntroCover();
+} else {
+  heroVideo.addEventListener('canplay', revealIntroCover, { once: true });
+  heroVideo.addEventListener('error', revealIntroCover, { once: true });
+  heroVideo.load();
+}
+
+enterButton.addEventListener('click', async () => {
   heroVideo.currentTime = 0;
-  heroVideo.play().catch(() => {});
+  enterButton.disabled = true;
+  try {
+    await heroVideo.play();
+  } catch {
+    enterButton.disabled = false;
+    enterButton.textContent = 'Toque para reproduzir';
+    return;
+  }
   document.body.classList.remove('site-locked');
   introScreen.classList.add('is-leaving');
   window.setTimeout(() => introScreen.remove(), 950);
